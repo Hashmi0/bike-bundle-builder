@@ -1,6 +1,6 @@
 import { EMPTY_CART, type CartState } from "./cart-types";
 
-export const STORAGE_KEY = "bike24:cart:v1";
+export const STORAGE_KEY = "bike-bundle:cart:v1";
 
 function isCartState(value: unknown): value is CartState {
   if (!value || typeof value !== "object") {

@@ -13,7 +13,7 @@ describe("SiteHeader", () => {
     );
 
     expect(
-      screen.getByRole("link", { name: "BIKE24 Bundle Builder" }),
+      screen.getByRole("link", { name: "Bike Bundle Builder" }),
     ).toHaveAttribute("href", "/bikes");
     expect(screen.getByRole("link", { name: "Bikes" })).toHaveAttribute(
       "href",

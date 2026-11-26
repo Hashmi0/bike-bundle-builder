@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 describe("siteConfig", () => {
   it("publishes the storefront name and primary routes", () => {
     expect(siteConfig).toEqual({
-      name: "BIKE24 Bundle Builder",
+      name: "Bike Bundle Builder",
       description: "Build a bike bundle with compatible accessories.",
       routes: {
         bikes: "/bikes",
